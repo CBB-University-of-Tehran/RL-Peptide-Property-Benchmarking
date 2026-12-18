@@ -148,6 +148,13 @@ Selected illustrative values reported in the accompanying manuscript are:
 | Cyclic | HIGHPLAY | 30 | **3.318** | 2.959–3.798 |
 
 **Do not compare values across AMP and Cyclic as if they were scores for the same task:** they use different references and different primary descriptor sets. Even within a category, distance is **not** a quality, activity, novelty, or overall-performance ranking. Low-N and selection effects are especially important for groups with only a few publicly reported candidates.
+## AI-assisted code development
+
+ChatGPT (OpenAI) was used to assist with code development,
+debugging, and refinement of the benchmarking workflow.
+The authors reviewed the code and take full responsibility
+for the implementation, analysis, and interpretation
+of the reported results.
 
 ## Reuse, attribution, and citation
 
